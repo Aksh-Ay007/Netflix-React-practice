@@ -1,14 +1,11 @@
-import React from 'react'
-import './App.css'
+import Body from "./components/Body";
 
 const App = () => {
-  return(
-      <div>
-    <h1 className="text-3xl font-bold text-green-700">Hello world!</h1>;
-  </div>
+  return (
+    <div>
+      <Body />
+    </div>
+  );
+};
 
-  )
-
-}
-
-export default App
+export default App;
